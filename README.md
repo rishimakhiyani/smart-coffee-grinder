@@ -49,7 +49,7 @@ Additional design considerations included motor speed, load cell resolution, cas
 
 The final prototype was assembled in week 12 and demonstrated the operation of the integrated grinding system.
 
-[Watch the prototype demonstration](./prototype-demo.mp4)
+[Watch the prototype demonstration](./prototype-demo.mp4?raw=true)
 
 ### Project Poster
 
