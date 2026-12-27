@@ -44,9 +44,16 @@ Additional design considerations included motor speed, load cell resolution, cas
 - Supported project scheduling and coordination.
 - Worked across different subsystems wherever additional support was needed.
 
+
 ## Prototype & Demonstration
 
 The final prototype was assembled in week 12 and demonstrated the operation of the integrated grinding system.
+
+[Watch the prototype demonstration](./prototype-demo.mp4)
+
+### Project Poster
+
+![Smart Coffee Grinder Project Poster](./project-poster.png)
 
 ## Future Improvements
 
